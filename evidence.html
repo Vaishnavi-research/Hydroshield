@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f38">
+  <meta name="description" content="Hydroshield tank-scale readings, development status and planned validation approach.">
+  <title>Hydroshield evidence &amp; validation</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="business.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Hydroshield home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>HYDROSHIELD<small>ADAPTIVE MARINE SYSTEMS</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav id="primary-navigation" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="solution.html">Solution</a><a href="prototype.html">Prototype</a><a href="evidence.html" aria-current="page">Evidence</a><a href="pricing.html">Pricing</a><a href="team.html">Team</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow eyebrow-dark">EVIDENCE, NOT PROMISES</p>
+      <h1>What the tank tests show.<br><em>What they do not.</em></h1>
+      <p class="page-lead">The project report records promising laboratory-stage readings. They are a starting point for validation—not a field-performance guarantee.</p>
+    </section>
+
+    <section class="evidence-section">
+      <div class="evidence-banner"><span class="evidence-icon" aria-hidden="true">i</span><p><strong>Read this as tank-scale evidence.</strong> The values below come from the supplied project materials. Full calibration, measurement geometry, frequency weighting and repeatability details are not yet published with the figures.</p></div>
+      <div class="readings-heading"><div><p class="eyebrow eyebrow-dark">RECORDED PROJECT READINGS</p><h2>Controller test levels</h2></div><span>Reported level · dB</span></div>
+      <div class="reading-grid" aria-label="Reported tank test readings by controller level">
+        <article><span>LEVEL 0</span><strong>92.18</strong><small>dB · curtain off</small><div class="reading-track"><i style="width:100%"></i></div></article>
+        <article><span>LEVEL 1</span><strong>68.42</strong><small>dB · moderate</small><div class="reading-track"><i style="width:74%"></i></div></article>
+        <article><span>LEVEL 2</span><strong>52.37</strong><small>dB · harmful</small><div class="reading-track"><i style="width:57%"></i></div></article>
+        <article><span>LEVEL 3</span><strong>34.65</strong><small>dB · critical</small><div class="reading-track"><i style="width:38%"></i></div></article>
+      </div>
+      <figure class="evidence-chart">
+        <div class="chart-heading"><div><span>REPORTED ACOUSTIC READINGS</span><h3>Sound level by controller test level</h3></div><small>Scale: 0–100 dB</small></div>
+        <svg viewBox="0 0 820 280" role="img" aria-labelledby="test-chart-title test-chart-description">
+          <title id="test-chart-title">Reported tank-scale acoustic readings</title>
+          <desc id="test-chart-description">Four horizontal bars show the reported readings: Level 0, curtain off, 92.18 dB; Level 1, moderate, 68.42 dB; Level 2, harmful, 52.37 dB; Level 3, critical, 34.65 dB. These are project-reported tank readings, not a field performance comparison.</desc>
+          <g class="chart-grid" aria-hidden="true">
+            <line x1="205" y1="35" x2="205" y2="230"></line><line x1="330" y1="35" x2="330" y2="230"></line><line x1="455" y1="35" x2="455" y2="230"></line><line x1="580" y1="35" x2="580" y2="230"></line><line x1="705" y1="35" x2="705" y2="230"></line>
+            <text x="205" y="250" text-anchor="middle">0</text><text x="330" y="250" text-anchor="middle">25</text><text x="455" y="250" text-anchor="middle">50</text><text x="580" y="250" text-anchor="middle">75</text><text x="705" y="250" text-anchor="middle">100 dB</text>
+          </g>
+          <g class="chart-row baseline-row"><text x="16" y="68">Level 0 · curtain off</text><rect x="205" y="50" width="460.9" height="24" rx="3"></rect><text class="chart-value" x="676" y="68">92.18</text></g>
+          <g class="chart-row"><text x="16" y="113">Level 1 · moderate</text><rect x="205" y="95" width="342.1" height="24" rx="3"></rect><text class="chart-value" x="557" y="113">68.42</text></g>
+          <g class="chart-row"><text x="16" y="158">Level 2 · harmful</text><rect x="205" y="140" width="261.9" height="24" rx="3"></rect><text class="chart-value" x="477" y="158">52.37</text></g>
+          <g class="chart-row"><text x="16" y="203">Level 3 · critical</text><rect x="205" y="185" width="173.3" height="24" rx="3"></rect><text class="chart-value" x="389" y="203">34.65</text></g>
+        </svg>
+        <figcaption class="chart-caption">Values transcribed from project materials. This chart records reported tank levels; it is not a calibrated comparative performance claim or an open-water result.</figcaption>
+      </figure>
+      <div class="evidence-images">
+        <figure><img src="assets/project/dashboard-IMG_20260123_133806.jpg" alt="Prototype acoustic monitoring dashboard showing signal analysis" loading="lazy"><figcaption>ACOUSTIC MONITORING INTERFACE</figcaption></figure>
+        <figure><img src="assets/project/dashboard-IMG_20260123_133815.jpg" alt="Prototype dashboard showing noise classification and control status" loading="lazy"><figcaption>CLASSIFICATION AND CONTROL INTERFACE</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section validation-section">
+      <div class="section-heading compact-heading"><p class="eyebrow eyebrow-dark">VALIDATION ROADMAP</p><h2>Make the next test<br><em>decision-grade.</em></h2></div>
+      <div class="validation-grid">
+        <article><span>01 · REPEAT</span><h3>Document the setup</h3><p>Log source-to-sensor distance, depth, test configuration, airflow, equipment and calibration status.</p></article>
+        <article><span>02 · COMPARE</span><h3>Control the conditions</h3><p>Repeat baseline and curtain-on measurements under the same conditions, with variability reported.</p></article>
+        <article><span>03 · EXTEND</span><h3>Plan a safe site pilot</h3><p>Assess current, salinity, mounting, power, service access and environmental responsibilities before field work.</p></article>
+      </div>
+      <p class="validation-note"><strong>Claims to hold until verified:</strong> open-water attenuation, depth rating, operating energy savings, ecological benefit, environmental impact and regulatory compliance.</p>
+    </section>
+
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>HYDROSHIELD<small>MEASURE · ADAPT · LEARN</small></span></a><p><span class="ai-disclosure">AI tools used: ChatGPT and Claude for website layout; GitHub Copilot for website creation and code cleanup.</span></p><a class="footer-top" href="#">Back to top ↑</a></footer>
+</body>
+</html>

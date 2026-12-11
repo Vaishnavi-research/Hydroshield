@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f38">
+  <meta name="description" content="Explore Hydroshield planning prices and calculate an illustrative purchase or rental estimate by quantity and term.">
+  <title>Hydroshield pricing &amp; quote builder</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="business.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/pricing.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Hydroshield home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>HYDROSHIELD<small>ADAPTIVE MARINE SYSTEMS</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav id="primary-navigation" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="solution.html">Solution</a><a href="prototype.html">Prototype</a><a href="evidence.html">Evidence</a><a href="pricing.html" aria-current="page">Pricing</a><a href="team.html">Team</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro pricing-intro">
+      <p class="eyebrow eyebrow-dark">COMMERCIAL MODEL · PLANNING ESTIMATES</p>
+      <h1>A clear starting point<br>for <em>site conversations.</em></h1>
+      <p class="page-lead">Explore the modelled purchase and rental options, adjust the quantity and term, and download an estimate brief for your project.</p>
+    </section>
+
+    <section class="pricing-disclaimer">
+      <span aria-hidden="true">!</span>
+      <p><strong>Planning prices only.</strong> Workbook estimates are unapproved and exclude GST, site-specific assessment, commissioning, additional service, shipping and other project costs. Final scope and price require supplier and mentor review.</p>
+    </section>
+
+    <section class="section offer-section" aria-labelledby="offers-title">
+      <div class="section-heading compact-heading"><p class="eyebrow eyebrow-dark">FOUR WAYS TO ENGAGE</p><h2 id="offers-title">Choose the right<br><em>commercial route.</em></h2></div>
+      <div class="offer-grid">
+        <article class="offer-card"><img class="offer-image" src="assets/media/products/coastal-system.png" alt="Concept image of the Hydroshield coastal system package" loading="lazy"><i class="image-credit-mark" aria-hidden="true">*</i><span>COASTAL · PURCHASE</span><h3>Coastal system</h3><p class="offer-price">From <strong>&#8377;54,999</strong><small>per unit · ex-GST</small></p><p>Planning rate for a coastal system purchase. Installation and site scope need assessment.</p><a href="#quote-builder" data-offer="coastal-purchase">Estimate this option <span aria-hidden="true">→</span></a></article>
+        <article class="offer-card"><img class="offer-image" src="assets/media/products/project-bundle.png" alt="Concept image of a multi-node Hydroshield project bundle" loading="lazy"><i class="image-credit-mark" aria-hidden="true">*</i><span>ENTERPRISE · PURCHASE</span><h3>Project bundle</h3><p class="offer-price">From <strong>&#8377;1,45,000</strong><small>per bundle · ex-GST</small></p><p>Project-specific planning rate. Final package depends on monitoring, sizing and site requirements.</p><a href="#quote-builder" data-offer="enterprise-purchase">Estimate this option <span aria-hidden="true">→</span></a></article>
+        <article class="offer-card"><img class="offer-image" src="assets/media/products/trial-access.png" alt="Concept image of the Hydroshield trial access kit" loading="lazy"><i class="image-credit-mark" aria-hidden="true">*</i><span>COASTAL · RENTAL</span><h3>Trial access</h3><p class="offer-price"><strong>&#8377;19,500</strong><small>for 3 months · &#8377;4,000 per extra month · ex-GST</small></p><p>Minimum 3-month rental package. Availability and service terms require confirmation.</p><a href="#quote-builder" data-offer="coastal-rental">Estimate this option <span aria-hidden="true">→</span></a></article>
+        <article class="offer-card"><img class="offer-image" src="assets/media/products/project-rental.png" alt="Concept image of Hydroshield equipment for project rental" loading="lazy"><i class="image-credit-mark" aria-hidden="true">*</i><span>ENTERPRISE · RENTAL</span><h3>Project rental</h3><p class="offer-price"><strong>&#8377;1,32,000</strong><small>for 6 months · &#8377;20,000 per extra month · ex-GST</small></p><p>Minimum 6-month rental package. Scope and service terms require confirmation.</p><a href="#quote-builder" data-offer="enterprise-rental">Estimate this option <span aria-hidden="true">→</span></a></article>
+      </div>
+      <p class="deposit-note">Model note: the workbook includes a &#8377;15,000 refundable Coastal rental deposit per unit as an assumption. It is not included in the estimate below and must be confirmed for any actual offer.</p>
+      <p class="deposit-note">*Gemini is used for generating the images of each of the packs.</p>
+    </section>
+
+    <section class="quote-builder-section" id="quote-builder">
+      <div class="quote-builder-intro">
+        <h2>Set your quantity.<br><em>See the total update.</em></h2>
+        <p>Change the offer, number of units and (for rentals) the term. The estimate updates instantly using the current workbook planning rates.</p>
+        <div class="quote-summary-card"><span>ESTIMATE TOTAL · EX-GST</span><output id="estimate-total" for="offer quantity term">&#8377;54,999</output><p id="estimate-breakdown" aria-live="polite">1 Coastal purchase × &#8377;54,999 per unit</p><div class="quote-unit-row"><span>Estimated per unit</span><strong id="estimate-unit">&#8377;54,999</strong></div></div>
+        <p class="quote-live-note" id="quote-status" role="status">Illustrative estimate only. No enquiry has been sent.</p>
+      </div>
+      <form class="quote-form" id="estimate-form">
+        <div class="form-heading"><span>01</span><div><h3>Configure the estimate</h3><p>Required fields are marked with an asterisk.</p></div></div>
+        <div class="form-grid">
+          <label class="field field-wide" for="offer">Offer type *<select id="offer" name="offer" required>
+            <option value="coastal-purchase">Coastal system · purchase</option>
+            <option value="enterprise-purchase">Enterprise bundle · purchase</option>
+            <option value="coastal-rental">Coastal system · rental</option>
+            <option value="enterprise-rental">Enterprise bundle · rental</option>
+          </select></label>
+          <label class="field" for="quantity">Quantity *<input id="quantity" name="quantity" type="number" min="1" step="1" value="1" required></label>
+          <label class="field" for="term">Rental term (months)<input id="term" name="term" type="number" min="3" step="1" value="3" disabled><small id="term-hint">Only applies to rental offers.</small></label>
+        </div>
+        <div class="quote-actions"><button class="button button-dark" type="submit">Download PDF quote <span aria-hidden="true">↓</span></button><span>Creates a PDF on this device; it is not emailed or submitted.</span></div>
+      </form>
+    </section>
+
+    <section class="section pricing-workflow">
+      <div class="section-heading compact-heading"><p class="eyebrow eyebrow-dark">HOW A REAL QUOTE WOULD WORK</p><h2>Scope first.<br><em>Then commercial terms.</em></h2></div>
+      <div class="quote-steps"><article><span>01</span><h3>Share the site</h3><p>Location, depth, noise source, timeline and available access.</p></article><article><span>02</span><h3>Assess the fit</h3><p>Review power, mounting, monitoring, safety and service needs.</p></article><article><span>03</span><h3>Agree the scope</h3><p>Confirm equipment, delivery, support, terms, taxes and quote validity.</p></article></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>HYDROSHIELD<small>MEASURE · ADAPT · LEARN</small></span></a><p><span class="ai-disclosure">AI tools used: ChatGPT and Claude for website layout; GitHub Copilot for website creation and code cleanup.</span></p><a class="footer-top" href="#">Back to top ↑</a></footer>
+</body>
+</html>
