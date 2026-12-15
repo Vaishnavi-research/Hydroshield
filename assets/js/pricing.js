@@ -1,29 +1,29 @@
 const offers = {
   "coastal-purchase": {
-    label: "Coastal system purchase",
-    unitLabel: "Coastal system",
+    label: "Hydroshield Coastal System",
+    unitLabel: "Hydroshield Coastal System",
     rate: 54999,
     rental: false,
     minimumMonths: 1
   },
   "enterprise-purchase": {
-    label: "Enterprise bundle purchase",
-    unitLabel: "Enterprise bundle",
+    label: "Hydroshield Project Bundle",
+    unitLabel: "Hydroshield Project Bundle",
     rate: 145000,
     rental: false,
     minimumMonths: 1
   },
   "coastal-rental": {
-    label: "Coastal system rental",
-    unitLabel: "Coastal system",
+    label: "Hydroshield Trial Access",
+    unitLabel: "Hydroshield Trial Access",
     rental: true,
     minimumMonths: 3,
     packageTotal: 19500,
     extraMonthlyRate: 4000
   },
   "enterprise-rental": {
-    label: "Enterprise bundle rental",
-    unitLabel: "Enterprise bundle",
+    label: "Hydroshield Project Rental",
+    unitLabel: "Hydroshield Project Rental",
     rental: true,
     minimumMonths: 6,
     packageTotal: 132000,
@@ -260,7 +260,7 @@ if (form) {
       if (offers[link.dataset.offer]) {
         offerInput.value = link.dataset.offer;
         document.querySelectorAll(".offer-card").forEach((card) => {
-          card.classList.toggle("is-selected", card.querySelector("[data-offer]") === link);
+          card.classList.toggle("is-selected", card === link);
         });
         configureOffer();
       }
